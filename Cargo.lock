@@ -1,0 +1,4 @@
+[[package]]
+name = "serde"
+version = "1.0.0"
+checksum = "f3957f57ca3585c87b6515746daecf5504bd3650d7c81d4f0a2455f3cf34e166"
